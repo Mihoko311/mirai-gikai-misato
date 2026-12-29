@@ -42,7 +42,7 @@
       "status": "held",
       "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/152schedule/pdf/giannichirann20261130.pdf",
       "sort_order": 4,
-      "summary": "通年議会の11月会議。議案9件と非核三原則の堅持を求める意見書（議発第1号）が提出されたが、審議結果は2026-12-22時点で公式サイト未公表。一般質問の通告一覧は公表なし。"
+      "summary": "通年議会の11月会議。議案9件と非核三原則の堅持を求める意見書（議発第1号）が提出されたが、審議結果は2026-12-29時点で公式サイト未公表。一般質問の通告一覧は公表なし。"
     },
     {
       "id": "r8-12",
@@ -56,6 +56,17 @@
       "summary": "通年議会の12月会議（定例会議）。議案12件・同意5件を審議。美里町文化会館の指定管理者の指定（議案第44号）は賛成10・反対2で原案可決、他は賛成12・反対0（同意は無記名投票）。一般質問は4人・12項目で、答弁要旨は議会だより次号待ちのため通告段階。"
     },
     {
+      "id": "r8-12-2",
+      "name": "令和8年度12月第2回会議",
+      "kind": "会議",
+      "starts_on": "2026-12-24",
+      "ends_on": "2026-12-24",
+      "status": "held",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf",
+      "sort_order": 6,
+      "summary": "通年議会の12月第2回会議（2026年12月24日）。一般会計補正予算（第7号）と下水道事業会計補正予算（第4号）の2議案を審議し、いずれも賛成12・反対0で原案可決（議長は表決に加わらない）。議会活性化調査特別委員会中間報告と議員派遣も議事日程に掲載されたが、結果は公式一覧に掲載なし。一般質問の通告一覧は公表なし。"
+    },
+    {
       "id": "r9-03",
       "name": "令和8年度3月会議",
       "kind": "定例会議",
@@ -63,7 +74,7 @@
       "ends_on": null,
       "status": "scheduled",
       "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/2012-0514-1541-2.html",
-      "sort_order": 6,
+      "sort_order": 7,
       "summary": "2027年3月2日午前10時から開催予定と公式サイトに掲載。議案・一般質問通告は未公表。"
     }
   ],
@@ -914,6 +925,50 @@
       "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
       "source_is_pdf": true,
       "sort_order": 19
+    },
+    {
+      "id": "misato-r8-12-2-01",
+      "session_id": "r8-12-2",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度美里町一般会計補正予算（第7号）",
+      "result": "原案可決（賛成12・反対0）",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "misato-r8-12-2-02",
+      "session_id": "r8-12-2",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度美里町下水道事業会計補正予算（第4号）",
+      "result": "原案可決（賛成12・反対0）",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "misato-r8-12-2-03",
+      "session_id": "r8-12-2",
+      "number_label": "議事日程",
+      "kind": "その他",
+      "title": "議会活性化調査特別委員会中間報告について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "misato-r8-12-2-04",
+      "session_id": "r8-12-2",
+      "number_label": "議事日程",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     }
   ],
   "bill_contents": [
@@ -1313,7 +1368,7 @@
       "bill_id": "misato-r8-11-10",
       "level": "normal",
       "summary": "「非核三原則の堅持と核兵器廃絶に向けた取組の推進を求める意見書」は、結果は公式サイトで未公表となりました。",
-      "body": "「非核三原則の堅持と核兵器廃絶に向けた取組の推進を求める意見書」は、結果は公式サイトで未公表となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。議事日程にのみ掲載され、議案等一覧にはない。審議結果は2026-12-22時点で公式サイト未公表。",
+      "body": "「非核三原則の堅持と核兵器廃絶に向けた取組の推進を求める意見書」は、結果は公式サイトで未公表となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。議事日程にのみ掲載され、議案等一覧にはない。審議結果は2026-12-29時点で公式サイト未公表。",
       "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/152schedule/pdf/giannichirann20261130.pdf"
     },
     {
@@ -1455,6 +1510,174 @@
       "summary": "「議員派遣について」は、結果は公式サイトで未公表となりました。",
       "body": "「議員派遣について」は、結果は公式サイトで未公表となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。",
       "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf"
+    },
+    {
+      "bill_id": "misato-r8-12-2-01",
+      "level": "normal",
+      "summary": "「令和8年度美里町一般会計補正予算（第7号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "「令和8年度美里町一般会計補正予算（第7号）」は、原案可決（賛成12・反対0）となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf"
+    },
+    {
+      "bill_id": "misato-r8-12-2-02",
+      "level": "normal",
+      "summary": "「令和8年度美里町下水道事業会計補正予算（第4号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "「令和8年度美里町下水道事業会計補正予算（第4号）」は、原案可決（賛成12・反対0）となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf"
+    },
+    {
+      "bill_id": "misato-r8-12-2-03",
+      "level": "normal",
+      "summary": "「議会活性化調査特別委員会中間報告について」は、結果は公式サイトで未公表となりました。",
+      "body": "「議会活性化調査特別委員会中間報告について」は、結果は公式サイトで未公表となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf"
+    },
+    {
+      "bill_id": "misato-r8-12-2-04",
+      "level": "normal",
+      "summary": "「議員派遣について」は、結果は公式サイトで未公表となりました。",
+      "body": "「議員派遣について」は、結果は公式サイトで未公表となりました。公式資料（美里町公式サイトの町議会ページ）に基づきます。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketu261224.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-09",
+      "level": "detailed",
+      "summary": "「美里町長等の損害賠償責任の一部免責に関する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月10日に賛成12・反対0で原案可決されました（議長は表決に加わりません）。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-10",
+      "level": "detailed",
+      "summary": "「美里町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では鳥獣被害対策実施隊員の報酬改正として特集され、「賛成全員（可決）」と表記されています。同じ6月会議の一般質問では髙嶋秀治議員が熊・イノシシなど大型有害鳥獣の対策を問い、町長は令和8年3月に緊急銃猟マニュアルを策定して机上訓練を実施し、捕獲用箱罠やドローンの購入を予定していると答えました。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-11",
+      "level": "detailed",
+      "summary": "「美里町子ども医療費の助成に関する条例の一部を改正する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では子ども医療費助成の食事療養費助成として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-12",
+      "level": "detailed",
+      "summary": "「美里町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では保育職員の配置特例措置として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-13",
+      "level": "detailed",
+      "summary": "「令和8年度美里町一般会計補正予算（第1号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月11日に賛成12・反対0で原案可決されました。議会だよりNo.88では令和8年度一般会計補正予算として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-14",
+      "level": "detailed",
+      "summary": "「令和8年度美里町国民健康保険特別会計補正予算（第1号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月11日に賛成12・反対0で原案可決されました。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-15",
+      "level": "detailed",
+      "summary": "「令和8年度美里町介護保険特別会計補正予算（第1号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月11日に賛成12・反対0で原案可決されました。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-16",
+      "level": "detailed",
+      "summary": "「令和8年度美里町病院事業会計補正予算（第1号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月11日に賛成12・反対0で原案可決されました。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。南郷病院の経営については9月会議の一般質問で佐野善弘議員が問い、町長は令和7年度は7659万円の純損失で、経営形態や医療機能の見直しを含め調査検討していると答えました（議会だよりNo.89）。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-06-17",
+      "level": "detailed",
+      "summary": "「工事請負変更契約の締結について（令和7年度旧美里町立不動堂中学校解体撤去工事）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "6月会議（定例会議）で審議され、2026年6月11日に賛成12・反対0で原案可決されました。議会だよりNo.88では旧不動堂中学校解体撤去工事費の増額として特集され、「賛成全員（可決）」と表記されています。同じ6月会議の一般質問では赤坂芳則議員が、落札額の31パーセントを上回るアスベスト処理費が追加提案されたことや失格基準価格を設けなかった理由、追加工事費の上限を問いました。町長は、把握できたアスベストは設計図書に明記し、解体目的で品質確保の必要がないため失格基準価格を設定しなかったと答え、追加工事は予期できない特別の状況が生じた場合に予算の範囲内で協議して負担する旨が契約書に表記され、さらに工事費が増える場合もあると述べました。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-07-03",
+      "level": "detailed",
+      "summary": "「美里町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "7月会議で審議され、2026年7月10日に賛成12・反対0で原案可決されました。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-07-04",
+      "level": "detailed",
+      "summary": "「美里町損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "7月会議で審議され、2026年7月10日に賛成12・反対0で原案可決されました。議会だよりNo.88には、この議案に関する討論や反対の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-07-05",
+      "level": "detailed",
+      "summary": "「令和8年度美里町一般会計補正予算（第2号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "7月会議で審議され、2026年7月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では一般会計補正予算として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-07-06",
+      "level": "detailed",
+      "summary": "「工事請負契約の締結について（令和7年度美里中学校屋内運動場棟空調設備整備工事【繰越明許】）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "7月会議で審議され、2026年7月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では美里中学校屋内運動場棟の空調設備整備工事請負契約として特集され、「賛成全員（可決）」と表記されています。避難所のエアコン設置については9月会議の一般質問でも問われ、町長は美里中学校体育館への設置予定に触れ、小学校体育館の活用方法を考えていくと答えました（議会だよりNo.89）。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-07-07",
+      "level": "detailed",
+      "summary": "「財産の取得について（美里町立小学校教育用タブレット端末等）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "7月会議で審議され、2026年7月10日に賛成12・反対0で原案可決されました。議会だよりNo.88では小学校教育用タブレット端末等の更新（財産の取得）として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori88.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-03",
+      "level": "detailed",
+      "summary": "「美里町宿泊税交付金基金条例」は、原案可決（賛成12・反対0）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月2日に賛成12・反対0で原案可決されました。議会だよりNo.89では宿泊税交付金基金条例として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-06",
+      "level": "detailed",
+      "summary": "「令和8年度美里町一般会計補正予算（第3号）」は、原案可決（賛成12・反対0）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月2日に賛成12・反対0で原案可決されました。議会だよりNo.89では令和8年度一般会計補正予算として特集され、「賛成全員（可決）」と表記されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-10",
+      "level": "detailed",
+      "summary": "「工事請負契約の締結について（美里町防災行政無線更新工事（第2期））」は、原案可決（賛成12・反対0）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月2日に賛成12・反対0で原案可決されました。議会だよりNo.89では防災行政無線更新工事（第2期）の工事請負契約として特集され、「賛成全員（可決）」と表記されています。同じ9月会議の一般質問では伊藤牧世議員が防災のデジタル化を問い、町長は調査研究しながら前向きに取り組みたいと答えました。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-11",
+      "level": "detailed",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、答申（賛成12・反対0）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月2日に賛成12・反対0で答申されました。議会だよりNo.89によると、人権擁護委員の推薦は岡文氏（西原）で、町長が議会の意見を聞いて法務大臣に推薦し、任期は令和9年1月から3年間とされています。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-12",
+      "level": "detailed",
+      "summary": "「令和7年度美里町水道事業会計未処分利益剰余金の処分及び決算認定について」は、原案可決・認定（賛成12・反対0）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月16日に賛成12・反対0で原案可決・認定されました。令和7年度決算7議案の一つとして決算審査特別委員会（委員長：前原吉宏議員）に付託され、2分科会の審査・現地調査・連合審査を経て、すべて認定すべきとの審査報告書が議長に提出されたと議会だよりNo.89に記載されています。反対討論の記載はありません。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
+    },
+    {
+      "bill_id": "misato-r8-09-13",
+      "level": "detailed",
+      "summary": "「令和7年度美里町一般会計歳入歳出決算認定について」は、認定（賛成11・反対1、反対：伊藤牧世）となりました。",
+      "body": "9月会議（定例会議）で審議され、2026年9月16日に賛成11・反対1で認定されました。反対は伊藤牧世議員のみで、議員別賛否は議会だよりNo.89と公式の賛否一覧に公表されています。決算審査特別委員会では認定すべきと報告されましたが、本会議の賛否討論では伊藤牧世議員が、地域スポーツクラブ支援事業業務委託料305万円について、委託業務が適正に執行されていないと判断し、業務委託決定の判断や選考の公平性・公明性・透明性の欠如を問題として反対しました。村松秀雄議員は、物価高騰や人口減少の中で限られた財源を有効に活用し、美里中学校へのコミュニティスクール導入など教育・子育て施策に充実が図られたとして賛成し、柳田政喜議員は両分科会で十分に検討され適正であるとして賛成しました。",
+      "source_url": "https://www.town.misato.miyagi.jp/15tyogikai/156koho/2026/pdf/gikaidayori89.pdf"
     }
   ],
   "general_questions": [
